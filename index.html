@@ -1,0 +1,96 @@
+<!-- <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios Práticos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Exercícios Práticos</h1>
+        <p>JavaScript - Tratamento de erros</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Exercício 1 - Verificação de idade</h2>
+            <input type="number" id="idade" placeholder="Digite sua idade">
+            <button onclick="verificarIdade()">Verificar idade</button>
+            <p id="resultadoIdade"></p>
+        </section>
+
+        <section class="card">
+            <h2>Exercício 2 - Calculadora</h2>
+            <input type="number" id="numero1" placeholder="Primeiro número">
+            <input type="number" id="numero2" placeholder="Segundo número">
+            <button onclick="dividir()">Dividir</button>
+            <p id="resultadoDivisao"></p>
+        </section>
+
+        <section class="card">
+            <h2>Exercício 3 - Sistema de Login</h2>
+            <input type="text" id="usuario" placeholder="Digite seu usuário">
+            <input type="password" id="senha" placeholder="Digite sua senha">
+            <button onclick="login()">Entrar</button>
+            <p id="resultadoLogin"></p>
+        </section>
+
+        <section class="card">
+            <h2>Exercício 4 - Sistema Bancário</h2>
+            <input type="number" id="saldo" placeholder="Digite seu saldo">
+            <input type="number" id="saque" placeholder="Valor do saque">
+            <button onclick="sacar()">Realizar saque</button>
+            <p id="resultadoSaque"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Atividade prática de JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Criar Conta</h1>
+        <p class="subtitulo">Preencha os dados para realizar seu cadastro.</p>
+
+        <form id="formCadastro">
+
+            <label>Nome completo</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label>E-mail</label>
+            <input type="text" id="email" placeholder="Digite seu e-mail">
+
+            <label>Senha</label>
+            <input type="password" id="senha" placeholder="Crie uma senha">
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+        <div id="mensagem"></div>
+        <div id="finalizacao"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
